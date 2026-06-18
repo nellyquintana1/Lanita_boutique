@@ -1,0 +1,151 @@
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Lanita Boutique</title>
+<style>
+body{
+margin:0;
+font-family:Arial,sans-serif;
+background:linear-gradient(135deg,#fff0f5,#ffe4e1);
+}
+header{
+text-align:center;
+padding:60px 20px;
+background:#ff6fa8;
+color:white;
+}
+header h1{font-size:42px;margin:0;}
+header p{font-size:20px;}
+
+.tabs{
+display:flex;
+justify-content:center;
+flex-wrap:wrap;
+padding:15px;
+background:white;
+}
+.tabs button{
+margin:8px;
+padding:12px 20px;
+border:none;
+border-radius:25px;
+cursor:pointer;
+font-weight:bold;
+background:#ffc0cb;
+}
+
+.content{
+max-width:900px;
+margin:auto;
+padding:20px;
+}
+.tabcontent{
+display:none;
+background:white;
+padding:25px;
+border-radius:20px;
+box-shadow:0 0 10px rgba(0,0,0,0.15);
+}
+
+.social{
+text-align:center;
+margin-top:30px;
+}
+.social a{
+text-decoration:none;
+margin:10px;
+padding:12px 20px;
+background:#ff6fa8;
+color:white;
+border-radius:20px;
+display:inline-block;
+}
+
+.whatsapp{
+position:fixed;
+bottom:20px;
+right:20px;
+background:#25D366;
+padding:15px;
+border-radius:50px;
+text-decoration:none;
+color:white;
+font-weight:bold;
+}
+
+.highlight{
+text-align:center;
+font-size:18px;
+font-style:italic;
+padding:20px;
+}
+</style>
+</head>
+<body>
+
+<header>
+<h1>Bienvenidos a Lanita Boutique ✨</h1>
+<p>Todo para vos en cualquier estación</p>
+</header>
+
+<div class="highlight">
+Descubrí calidad, estilo y moda pensada para vos. ¡Creá tus mejores outfits!
+</div>
+
+<div class="tabs">
+<button onclick="openTab('q')">Quiénes somos</button>
+<button onclick="openTab('p')">Qué podés encontrar</button>
+<button onclick="openTab('e')">Envíos</button>
+<button onclick="openTab('m')">Medios de pago</button>
+</div>
+
+<div class="content">
+
+<div id="q" class="tabcontent">
+<h2>Quiénes somos</h2>
+<p>Somos un local con unos años de experiencia reconocida porque tenemos calidad y estilo para tus outfits.</p>
+</div>
+
+<div id="p" class="tabcontent">
+<h2>Lo que podés encontrar</h2>
+<p>Ropa de invierno, verano y cualquier estación.</p>
+<p>Tenemos variedades en marcas y colores para niños, caballeros y damas.</p>
+</div>
+
+<div id="e" class="tabcontent">
+<h2>Envíos</h2>
+<p>Realizamos envíos a barrios cercanos y dentro de la provincia.</p>
+</div>
+
+<div id="m" class="tabcontent">
+<h2>Medios de pago</h2>
+<p>Aceptamos todos los medios de pago.</p>
+<p><b>Alias:</b> nellyquintana4</p>
+</div>
+
+<div class="social">
+<h2>Seguinos en nuestras redes</h2>
+<a href="https://www.instagram.com/nelly_quintana9?igsh=MTloYnJvcTYweDl4dA==" target="_blank">Instagram</a>
+<a href="https://www.facebook.com/share/1CgFyXs6yo/" target="_blank">Facebook</a>
+</div>
+
+</div>
+
+<a class="whatsapp" href="https://wa.me/543704256009?text=Hola%20Lanita%20Boutique%20✨%20Estoy%20interesada%20en%20obtener%20informaci%C3%B3n%20sobre%20productos%20del%20local." target="_blank">WhatsApp</a>
+
+<script>
+function openTab(tab){
+var x=document.getElementsByClassName("tabcontent");
+for(var i=0;i<x.length;i++){
+x[i].style.display="none";
+}
+document.getElementById(tab).style.display="block";
+}
+openTab('q');
+</script>
+
+</body>
+</html>
